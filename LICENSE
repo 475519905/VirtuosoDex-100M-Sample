@@ -1,0 +1,20 @@
+VirtuosoDex-100M Public Evaluation Sample License
+Copyright (c) 2026 VirtuosoDex Research Team. All rights reserved.
+
+1. Evaluation Grant
+   Permission is granted, free of charge, to download, inspect, and evaluate the
+   5 sample 3D animation sequences and shared skeleton/keyboard assets in this
+   repository for internal technical evaluation, pipeline integration testing,
+   and quality benchmarking (both academic and commercial evaluation).
+
+2. Restrictions
+   You may NOT redistribute, mirror, sub-license, resell, or bundle these sample
+   files (in whole or in part) as a standalone dataset or inside third-party
+   datasets or commercial products without a valid VirtuosoDex-100M Commercial
+   License.
+
+3. Full Corpus Commercial Licensing
+   To license the complete VirtuosoDex-100M corpus (10,000 works, 579.6 hours,
+   125,194,411 frames @ 60 fps across 100 shards) for commercial AI/robotics
+   training, embodied manipulation, or 3D production, submit an inquiry at:
+   https://huggingface.co/datasets/test4755/VirtuosoDex-100M
